@@ -18,4 +18,5 @@
  * began analysis of trinity results:
     * 11 contigs built from reads that were generated 5 haplotypes
     * reference based assembly to haplotype sequences found in genious folder: Local/CaptureSeq/Trinity_mock_1mut_10.12.20 
+    * runtime was ~2min
  

@@ -41,4 +41,7 @@
         * fixed issue by renaming GATK.tar file in /home/u32/corykeith/tools to GenomeAnalysisTK[-3.8.tar.bz2
     * I started over from scratch, removing all previous work, from the installation documentation
 : https://gwcbi.github.io/haphpipe_docs/install/#predicthaplo-installation-instructions
+    * problems solving the environment. I will ask for help from Alise on Thursday.
+ * Registered for a workshop on Nov 6 and 7
+
  

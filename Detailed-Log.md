@@ -37,7 +37,8 @@
  * Haphpipe installation problems
     * GATK registration problem
         * installed GATK by downloading tar from: https://software.broadinstitute.org/gatk/download/archive (v3.8)
-        * also installed GATK by bioconda: 
-            conda install -c conda-forge -c bioconda gatk
-
+        * also installed GATK by bioconda: conda install -c conda-forge -c bioconda gatk
+        * fixed issue by renaming GATK.tar file in /home/u32/corykeith/tools to GenomeAnalysisTK[-3.8.tar.bz2
+    * I started over from scratch, removing all previous work, from the installation documentation
+: https://gwcbi.github.io/haphpipe_docs/install/#predicthaplo-installation-instructions
  

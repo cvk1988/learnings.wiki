@@ -42,6 +42,15 @@
     * I started over from scratch, removing all previous work, from the installation documentation
 : https://gwcbi.github.io/haphpipe_docs/install/#predicthaplo-installation-instructions
     * problems solving the environment. I will ask for help from Alise on Thursday.
+        * I left it running and the environment was solved. I don't know what this means, so I will ask Alise.
+        * Installation moved forward:
+            * warning: "Executing transaction: /  
+For Linux 64, Open MPI is built with CUDA awareness but this support is disabled by default.
+To enable it, please set the environmental variable OMPI_MCA_opal_cuda_support=true before
+launching your MPI processes. Equivalently, you can set the MCA parameter in the command line:
+mpiexec --mca opal_cuda_support 1 ..."
+    *Problems solved, demo dataset work. Next steps are to learn the documentation
+
  * Registered for a workshop on Nov 6 and 7
 
  

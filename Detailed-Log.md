@@ -29,5 +29,15 @@
     * need to check with Alise, perhaps my order of operations is incorrect
  * CLiqueSNV with above SAM file
 
+# 10.14.20
+ * CliqueSNV data analysis in Geneious path: Local/Cotton Project/ CliqueSNV_mock_1mut
+    * 3 assembled haplotypes of frequencies 33%, 14% and 7.2%
+    * 33% haplotype had 4 SNPS from the mock community haplotype 1
+    * the other two haplotypes were chimera sequences
+ * Haphpipe installation problems
+    * GATK registration problem
+        * installed GATK by downloading tar from: https://software.broadinstitute.org/gatk/download/archive (v3.8)
+        * also installed GATK by bioconda: 
+            conda install -c conda-forge -c bioconda gatk
 
  

@@ -53,4 +53,12 @@ mpiexec --mca opal_cuda_support 1 ..."
 
  * Registered for a workshop on Nov 6 and 7
 
- 
+# 10/15/20
+ *Meeting with Alise
+    * changed the --split usage in the savage_mock.sh to 8 because the coverage was too high and may have been an issue with the wall time
+        *this is called threading: processes working in parallel with a partitioned dataset
+    * changed the walltime to 72:00:00 just in case
+    * CLiqueSNV problems with assembling haplotypes were discussed
+        * perhaps not enough variation in the sample as mutations
+        * problems with the frequency were discussed. Raising an issue on Github, perhaps it is a problem with our mock_dataset
+

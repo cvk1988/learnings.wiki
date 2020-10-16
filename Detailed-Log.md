@@ -54,11 +54,24 @@ mpiexec --mca opal_cuda_support 1 ..."
  * Registered for a workshop on Nov 6 and 7
 
 # 10/15/20
- *Meeting with Alise
+ * Meeting with Alise
     * changed the --split usage in the savage_mock.sh to 8 because the coverage was too high and may have been an issue with the wall time
         *this is called threading: processes working in parallel with a partitioned dataset
     * changed the walltime to 72:00:00 just in case
     * CLiqueSNV problems with assembling haplotypes were discussed
         * perhaps not enough variation in the sample as mutations
         * problems with the frequency were discussed. Raising an issue on Github, perhaps it is a problem with our mock_dataset
+ * Haphpipe work
+    * reference based assembly worked on the 1mut dataset 
+    * denovo assembly requires a .gtf file. I was unsure of this file type
+        * it is a Gene transfer file which has detailed information on annotations of a genome.
+        * they can be downloaded from genbank as a .gff file which can be converted to a .gtf file: https://bioinformatics.stackexchange.com/questions/11042/how-to-convert-gff-to-gtf
+        * PredictHaplo requires an interval.txt file. I am not sure what this is, but I can find out
+ *SAVAGE work
+    * the changes to the PBS script on the mock community worked for the first stage. The problem was with the threads.
+    * Stage a was the only completed stage out of three, the issue was raised on git and I can look for solutions to my problems when I have more time, as it was answered
+ * Metrics of comparisons of tools: https://www.sciencedirect.com/science/article/pii/S1567134820301088?via%3Dihub
+    * section 2.3 describes Recall and Precision
+        * Recall: Ability to recall the correct haplotypes
+        * Precision: not calling false negatives 
 

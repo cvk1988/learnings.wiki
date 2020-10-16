@@ -66,8 +66,11 @@ mpiexec --mca opal_cuda_support 1 ..."
     * denovo assembly requires a .gtf file. I was unsure of this file type
         * it is a Gene transfer file which has detailed information on annotations of a genome.
         * they can be downloaded from genbank as a .gff file which can be converted to a .gtf file: https://bioinformatics.stackexchange.com/questions/11042/how-to-convert-gff-to-gtf
+        * Installed PredictHaplo_reference and PredictHaplo denovo: https://bmda.dmi.unibas.ch/software.html
+            * had to run $make to compile the program
+            * need to make a config file to run the program
         * PredictHaplo requires an interval.txt file. I am not sure what this is, but I can find out
- *SAVAGE work
+ * SAVAGE work
     * the changes to the PBS script on the mock community worked for the first stage. The problem was with the threads.
     * Stage a was the only completed stage out of three, the issue was raised on git and I can look for solutions to my problems when I have more time, as it was answered
  * Metrics of comparisons of tools: https://www.sciencedirect.com/science/article/pii/S1567134820301088?via%3Dihub

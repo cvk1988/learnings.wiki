@@ -77,4 +77,23 @@ mpiexec --mca opal_cuda_support 1 ..."
     * section 2.3 describes Recall and Precision
         * Recall: Ability to recall the correct haplotypes
         * Precision: not calling false negatives 
-
+# 10/20/2020
+ * Read the issue resolution on CliqueSNV
+    * he suggested the -tf parameter is set too high at 5% even though the frequency of the least abundant haplotype is set to 6.25%. I will attempt to address this before I flag the issue
+ * Updated Conda
+ * .gff to .gtf file conversion
+    * AGAT seems to be the best from reading blogs: https://github.com/NBISweden/AGAT
+    * installed AGAT in an environment on the HPC
+ * I downloaded the .gff3 file from GenBank
+    * CLCuMV NCBI Reference Sequence: NC_011804.1
+    * Send To > Complete Record > File > GFF3
+    * converted to gtf with AGAT
+        * wrote script for AGAT in scripts folder
+ * still need an interval_txt file for predicthaplo as part of the haphpipe pipeline
+    * define subsets of the genome in interval notation
+    * Interval formats found from GATK documentation: https://gatk.broadinstitute.org/hc/en-us/articles/360035531852-Intervals-and-interval-lists
+        * Picard style
+        * BED format
+        * VCF file
+        * GATK style
+        * haphpipe documentation does not specify the type of file for the interval list, but says .txt so maybe Picard?

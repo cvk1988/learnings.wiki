@@ -100,3 +100,6 @@ mpiexec --mca opal_cuda_support 1 ..."
 # 10/22/20
  * CliqueSNV troubleshoot
     * lowered -tf value to 0.01 to attempt to assemble all haplotypes at correct frequencies
+ * code block: ```bash 
+the three ` signal code block followed immediately by the name of the language, then a new line, new line, and finally three boop boop boops
+```

@@ -105,3 +105,9 @@ mpiexec --mca opal_cuda_support 1 ..."
 ```bash
 the three ` signal code block followed immediately by the name of the language, then a new line, new line, and finally three boop boop boops
 ```
+ * predicthaplo troubleshoot:
+     * looked at usage and the argument flag in the haphpipe documentation was wrong for the intervals
+     * needed to add predicthaplo path to the haphpipe_predicthaplo.sh using:
+```bash
+export PATH=$PATH:/path/to/fuckingtool
+```

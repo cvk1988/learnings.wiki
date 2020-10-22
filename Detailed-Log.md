@@ -97,3 +97,6 @@ mpiexec --mca opal_cuda_support 1 ..."
         * VCF file
         * GATK style
         * haphpipe documentation does not specify the type of file for the interval list, but says .txt so maybe Picard?
+# 10/22/20
+ * CliqueSNV troubleshoot
+    * lowered -tf value to 0.01 to attempt to assemble all haplotypes at correct frequencies

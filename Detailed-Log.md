@@ -111,3 +111,45 @@ the three ` signal code block followed immediately by the name of the language, 
 ```bash
 export PATH=$PATH:/path/to/fuckingtool
 ```
+
+# 11/7/20 (Workshop)
+ * Best practices for data structure and reporducibility
+ * cookiecutter
+ * git
+ * directory structure!!!
+ * Biden projected president elect, so lots of tequila
+
+# 11/8/20 (Workshop)
+ * R workshop on cloud
+ * tidyverse
+ * ggplot
+ 
+
+# 11/10/20
+ * wrote scripts to unzip all files from plate 2
+ * set up directory structure for captureseq project on xdisk/jkbrown
+ * set up aliases on .bashrc for ease of travel between my home directory and xdisk
+ * need to work on best practices for directory structure
+ * built indexes for gossypium and clcu
+ * need to learn how to use multiple indexes to align reads in one run? is this possible?
+ * installed trimmomatic
+     * need to learn usage and write a script: http://www.usadellab.org/cms/?page=trimmomatic
+     * find info for the illumina adapters
+     * need to look in cotton report for information on illumina machine
+ * I need to find out where the unused files will be stored when aligning the reads to cotton so I can pipe those reads to the next bowtie alignment to the CLCuMuV and B reads
+ * Moved Captureseq data to EMPRESS
+
+#11/11/20
+ * Trimmomatic usage script
+    * Trueseq3-PE primers
+ * bowtie2 alignment with WA05 as a test
+    * the SAM file was generated with a few reads aligning, but I don't know where the unused reads are!
+    * found the unused reads needed the --un-conc argument with the path to where to put the reads
+ * can use unaligned reads to assembled genomes in pipe
+    * WA05 alignment was CLCuMuV
+    * ran in to problems with the 5' and 3' terminal ends not aligning, but found a solution I used earlier by pasting some sequences on each end to simulate a circle. found that it is "common" here: https://www.biostars.org/p/341684/
+ * ran cliquesnv on WA05 SAM file. 
+    * 25 haplotypes with minor to no changes in the whole genome. this is turning into a crap shoot
+ * started assembly of WD08 because it has the highest number of reads for Mac07 variety
+
+

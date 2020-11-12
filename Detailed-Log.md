@@ -139,7 +139,7 @@ export PATH=$PATH:/path/to/fuckingtool
  * I need to find out where the unused files will be stored when aligning the reads to cotton so I can pipe those reads to the next bowtie alignment to the CLCuMuV and B reads
  * Moved Captureseq data to EMPRESS
 
-#11/11/20
+# 11/11/20
  * Trimmomatic usage script
     * Trueseq3-PE primers
  * bowtie2 alignment with WA05 as a test
@@ -151,5 +151,16 @@ export PATH=$PATH:/path/to/fuckingtool
  * ran cliquesnv on WA05 SAM file. 
     * 25 haplotypes with minor to no changes in the whole genome. this is turning into a crap shoot
  * started assembly of WD08 because it has the highest number of reads for Mac07 variety
+
+# 11/12/20
+ * Added 160nt to either both ends of the linear helper and beta to simulate a circle and rebuilt the bowtie2 indices for reference based alignment
+ * made the new indexes using the circular simulated references of CLCuMuB and CLCuMuV
+ * wrote for loop iterative scripts to handle multiple files for trimmomatic to be used with all of the capseq data
+    * wrote scripts in bowtie2 to align reads to cotton, take the unused reads and align to CLCuMuV, and then take the unused reads to align to CLCuMuB. There are 3 bowtie scripts and 1 trimmomatic script
+ * showed alise my scripts and she suggested to move away from hardcoding my directory structure. I made the directory structure in the shell and then assigned variables to the location of the directory and then called them in the arguments of the scripts. 
+    * she told me to make a config.sh file to assign all of the variables and to make the directory structure so that when I run a run.sh script anywhere it will make the directory structure I want, name the files how I want, and use the files in a parallel pipeline.
+     * still don't full understand this, but I am going to try to find out what she means by reading her code from: https://github.com/aponsero/Haplo_mock_generator. Also, will definitely look in her other repos to see if I can familiarize myself with the tools.
+ * should I move forward with assembling all of the consensus genomes using a reference based assembler? I think I need to learn best practices before I jump in, just in case I never learn and move on because I have results.
+ * WD08 had less than 100 reads which assembled to helper or sat. Mac07 seems to have little promise in sifting out viral genomes. DERN!
 
 

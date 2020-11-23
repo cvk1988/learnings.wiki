@@ -163,4 +163,16 @@ export PATH=$PATH:/path/to/fuckingtool
  * should I move forward with assembling all of the consensus genomes using a reference based assembler? I think I need to learn best practices before I jump in, just in case I never learn and move on because I have results.
  * WD08 had less than 100 reads which assembled to helper or sat. Mac07 seems to have little promise in sifting out viral genomes. DERN!
 
+# 11/16/20
+
+* Need to revist the config file and the pipeline strategy. Using iterative for loops with hardcoded paths is apparently not good practice and it will cause problems in parallelization for larger datasets. 
+* I need to start pushing my projects and scripts to get so Alise can make corrections and suggestions. Also as a part of best practices.
+
+# 11/23/20
+
+* Built Bowtie2 indices for cacao genomes. Stored in: /xdisk/jkbrown/mig2020/rsgrps/jkbrown/cory/reference_genomes/bowtie2_indices.
+* started aligning USDA reads in an iterative for loop to the individual bowtie indices (6 in total). I wonder if I can add all files to one database with > as a delimiter in fasta files? Need to follow up.
+* aligned all reads to the 6 indices in subsequent steps.
+* de novo assembled using SPades default parameters.
+
 
